@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CreativeZone - Stationery & Art Store</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #d9d9d9; /* light gray background */
+    color: #000; /* black text */
+  }
+  header h1 {
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background-color: #333;
+    padding: 10px;
+    font-weight: 800;
+    font-size: 2.2em;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+  nav {
+    background-color: #555;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: 600;
+    font-size: 1em;
+  }
+  nav a:hover, nav a.active {
+    text-decoration: underline;
+    color: #f1f1f1;
+  }
+  main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 15px;
+  }
+  section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    display: none;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  }
+  section.active {
+    display: block;
+  }
+  h2 {
+    border-bottom: 2px solid #444;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  form {
+    max-width: 400px;
+  }
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 14px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+  }
+  input[type="submit"] {
+    background-color: #333;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+  }
+  input[type="submit"]:hover {
+    background-color: #555;
+  }
+  .error {
+    color: red;
+    font-size: 0.9em;
+  }
+  .product-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .product-item {
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    padding: 15px;
+    width: 220px;
+    color: #000;
+    box-shadow: 0 0 5px #bbb;
+  }
+  .product-item img {
+    width: 100%;
+    border-radius: 6px;
+  }
+  .product-item h3 {
+    margin: 10px 0 5px;
+    font-size: 1.1em;
+  }
+  .product-item p {
+    font-size: 0.9em;
+  }
+  ul {
+    list-style: inside disc;
+  }
+  .customer-care {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+  .customer-care img {
+    height: 48px;
+    width: 48px;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CREATIVEZONE - Stationery & Crafts</h1>
+  <nav>
+    <a href="#home" class="active" onclick="showSection('home'); return false;">Home</a>
+    <a href="#products" onclick="showSection('products'); return false;">Products</a>
+    <a href="#login" onclick="showSection('login'); return false;">Login</a>
+    <a href="#orders" onclick="showSection('orders'); return false;">Orders</a>
+    <a href="#wishlist" onclick="showSection('wishlist'); return false;">Wishlist</a>
+    <a href="#reviews" onclick="showSection('reviews'); return false;">Reviews</a>
+    <a href="#customer-care" onclick="showSection('customer-care'); return false;">Customer Care</a>
+    <a href="#reporting" onclick="showSection('reporting'); return false;">Reporting</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Home -->
+  <section id="home" class="active" style="text-align:center;">
+    <h2>Welcome to CreativeZone</h2>
+    <p style="font-size:1.2em;">Your one-stop store for all things stationery, painting, and craft supplies.</p>
+    <img src="C:\Users\LENOVO\Downloads\Papelaria Fofa Infor Andrade.jpeg" 
+         alt="Art Supplies" style="width:25%; border-radius:10px; margin-top:15px;">
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>Our Featured Products</h2>
+    <div class="product-list">
+      <div class="product-item">
+        <img src="C:\Users\LENOVO\Downloads\How to draw a pumpkin step by step drawing 2021 _ Procreate.jpeg">
+        <h3>Premium Sketchbook</h3>
+        <p>Acid-free pages for artists and designers.</p>
+        <p><strong>Price:</strong> ₹499</p>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\LENOVO\Downloads\3_5_6_9PCS Miniature Gell Professional Nylon Brush Acrylic Painting Thin Hook Line Pen Supplies Hand Painted A3 - AliExpress 15.jpeg">
+        <h3>Artist Brush Set</h3>
+        <p>Set of 10 fine quality brushes for acrylic & watercolor.</p>
+        <p><strong>Price:</strong> ₹899</p>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\LENOVO\Downloads\download (1).jpeg">
+        <h3>Canvas Board Set</h3>
+        <p>Pack of 3 pre-stretched cotton canvas boards.</p>
+        <p><strong>Price:</strong> ₹1,299</p>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\LENOVO\Downloads\Watercolor Paint Set.jpeg">
+        <h3>Watercolor Palette</h3>
+        <p>Vibrant shades for professional artists.</p>
+        <p><strong>Price:</strong> ₹1,099</p>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\LENOVO\Downloads\16 Creative Craft Ideas for DIY Magic.jpeg">
+        <h3>DIY Craft Kit</h3>
+        <p>Fun and colorful supplies for kids and adults alike.</p>
+        <p><strong>Price:</strong> ₹799</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login -->
+  <section id="login">
+    <h2>User Login</h2>
+    <form id="loginForm" novalidate>
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" required />
+      <div id="loginEmailError" class="error"></div>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" required />
+      <div id="loginPasswordError" class="error"></div>
+
+      <input type="submit" value="Login" />
+    </form>
+  </section>
+
+  <!-- Orders -->
+  <section id="orders">
+    <h2>Your Orders</h2>
+    <ul>
+      <li><strong>Order #501:</strong> Artist Brush Set - Delivered</li>
+      <li><strong>Order #502:</strong> Watercolor Palette - Shipping</li>
+    </ul>
+  </section>
+
+  <!-- Wishlist -->
+  <section id="wishlist">
+    <h2>Wishlist</h2>
+    <ul>
+      <li>Premium Sketchbook <button onclick="alert('Item added to cart!')">Add to Cart</button></li>
+    </ul>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <p>⭐️⭐️⭐️⭐️⭐️ “Loved the brush set quality!” – Arjun</p>
+    <p>⭐️⭐️⭐️⭐️ “Canvas boards are perfect for acrylics.” – Kavya</p>
+  </section>
+
+  <!-- Customer Care -->
+  <section id="customer-care">
+    <h2>Customer Care</h2>
+    <div class="customer-care">
+      <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Phone">
+      <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Email">
+    </div>
+    <p>Call us at <a href="tel:+918001234567">+91 80012 34567</a> or email <a href="mailto:support@creativezone.com">support@creativezone.com</a></p>
+  </section>
+
+  <!-- Reporting -->
+  <section id="reporting">
+    <h2>Report an Issue</h2>
+    <ul>
+      <li>Report wrong item delivered</li>
+      <li>Report payment issue</li>
+      <li>Report damaged product</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('main section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.querySelectorAll('nav a').forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === '#' + id) link.classList.add('active');
+    });
+  }
+
+  document.getElementById('loginForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const email = document.getElementById('loginEmail').value;
+    const pass = document.getElementById('loginPassword').value;
+    const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+    document.getElementById('loginEmailError').textContent = emailPattern.test(email) ? '' : 'Enter a valid email.';
+    document.getElementById('loginPasswordError').textContent = pass.length >= 6 ? '' : 'Password must be at least 6 characters.';
+    if (emailPattern.test(email) && pass.length >= 6) alert('Login successful!');
+  });
+</script>
+
+</body>
+</html>
